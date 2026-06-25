@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ob-Havo</title>
+    <link rel="stylesheet" href="./main.css" />
+  </head>
+  <body>
+    <div class="card">
+      
+      <form class="search" id="search-form">
+        <input type="text" placeholder="Shahar nomi" id="search-input" required />
+        <button type="submit"><img src="./images/search.png" alt="" /></button>
+      </form>
+
+      <div class="weather">
+        <img src="./images/clouds.png" class="weather-icon" alt="" />
+        <h1 class="temp">--°C</h1>
+        <h2 class="city">Yuklanmoqda...</h2>
+      </div>
+
+      <div class="forecast" id="forecast-list">
+      </div>
+
+    </div>
+    <script src="./main.js"></script>
+  </body>
+</html>
